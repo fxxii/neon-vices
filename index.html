@@ -1,0 +1,88 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>GTA VI - Vice City</title>
+    <meta name="description" content="GTA VI - Open world action game set in Vice City. Drive, explore, and complete missions.">
+    <link rel="stylesheet" href="css/style.css">
+    <link href="https://fonts.googleapis.com/css2?family=Orbitron:wght@400;700;900&family=Rajdhani:wght@300;400;500;600;700&display=swap" rel="stylesheet">
+</head>
+<body>
+    <div id="loading-screen">
+        <div class="loading-content">
+            <h1 class="game-title">GTA VI</h1>
+            <h2 class="game-subtitle">VICE CITY</h2>
+            <div class="loading-bar-container">
+                <div class="loading-bar" id="loading-bar"></div>
+            </div>
+            <p class="loading-text" id="loading-text">Initializing...</p>
+        </div>
+    </div>
+
+    <div id="main-menu" style="display:none;">
+        <div class="menu-bg"></div>
+        <div class="menu-content">
+            <h1 class="menu-title">GTA VI</h1>
+            <h2 class="menu-subtitle">VICE CITY</h2>
+            <div class="menu-buttons">
+                <button class="menu-btn" id="btn-new-game">NEW GAME</button>
+                <button class="menu-btn" id="btn-controls">CONTROLS</button>
+            </div>
+        </div>
+        <div id="controls-panel" style="display:none;">
+            <h3>CONTROLS</h3>
+            <div class="control-row"><span class="key">W A S D</span> <span>Move / Drive</span></div>
+            <div class="control-row"><span class="key">SHIFT</span> <span>Sprint / Nitro</span></div>
+            <div class="control-row"><span class="key">E</span> <span>Enter / Exit Vehicle</span></div>
+            <div class="control-row"><span class="key">SPACE</span> <span>Handbrake</span></div>
+            <div class="control-row"><span class="key">F</span> <span>Interact / Punch</span></div>
+            <div class="control-row"><span class="key">M</span> <span>Toggle Map</span></div>
+            <div class="control-row"><span class="key">ESC</span> <span>Pause</span></div>
+            <button class="menu-btn" id="btn-back">BACK</button>
+        </div>
+    </div>
+
+    <canvas id="game-canvas"></canvas>
+    
+    <div id="hud" style="display:none;">
+        <div id="hud-top-right">
+            <div id="wanted-stars">
+                <span class="star" data-index="0">★</span>
+                <span class="star" data-index="1">★</span>
+                <span class="star" data-index="2">★</span>
+                <span class="star" data-index="3">★</span>
+                <span class="star" data-index="4">★</span>
+            </div>
+            <div id="money">$0</div>
+        </div>
+        <div id="hud-top-left">
+            <div id="health-bar-container">
+                <div id="health-bar"></div>
+            </div>
+            <div id="armor-bar-container">
+                <div id="armor-bar"></div>
+            </div>
+        </div>
+        <div id="minimap-container">
+            <canvas id="minimap-canvas" width="200" height="200"></canvas>
+        </div>
+        <div id="mission-text" style="display:none;"></div>
+        <div id="notification" style="display:none;"></div>
+        <div id="speed-display" style="display:none;">
+            <span id="speed-value">0</span> MPH
+        </div>
+    </div>
+
+    <div id="pause-menu" style="display:none;">
+        <div class="pause-overlay"></div>
+        <div class="pause-content">
+            <h2>PAUSED</h2>
+            <button class="menu-btn" id="btn-resume">RESUME</button>
+            <button class="menu-btn" id="btn-quit">QUIT TO MENU</button>
+        </div>
+    </div>
+
+    <script type="module" src="js/main.js"></script>
+</body>
+</html>
