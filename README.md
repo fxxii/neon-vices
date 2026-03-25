@@ -2,6 +2,8 @@
 
 ![Neon Vices: Underworld](assets/header.png)
 
+**[🎮 PLAY THE DEMO NOW IN YOUR BROWSER](https://fxxii.github.io/neon-vices/)**
+
 ## 🌃 The Vision
 **Neon Vices: Underworld** is a high-performance, open-world action engine built entirely for the modern web. Inspired by the neon-drenched aesthetics of the 80s and the raw energy of urban exploration, this project pushes the boundaries of what is possible in a browser-based environment.
 
