@@ -1,5 +1,5 @@
 // ============================================
-// GTA VI - VICE CITY
+// Neon Vices - NEON CITY
 // Main Game Entry Point
 // ============================================
 
@@ -148,7 +148,7 @@ class Game {
         const loadingBar = document.getElementById('loading-bar');
         const loadingText = document.getElementById('loading-text');
         const steps = [
-            'Generating Vice City...',
+            'Generating Neon City...',
             'Building roads and highways...',
             'Constructing buildings...',
             'Planting vegetation...',
@@ -156,7 +156,7 @@ class Game {
             'Populating citizens...',
             'Tuning radio stations...',
             'Preparing missions...',
-            'Welcome to Vice City!'
+            'Welcome to Neon City!'
         ];
 
         for (let i = 0; i < steps.length; i++) {

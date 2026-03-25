@@ -1,5 +1,5 @@
 // ============================================
-// GTA VI - Procedural Audio System
+// Neon Vices - Procedural Audio System
 // Web Audio API - Music + SFX
 // ============================================
 

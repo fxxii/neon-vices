@@ -1,5 +1,5 @@
 // ============================================
-// GTA VI - Mission System
+// Neon Vices - Mission System
 // ============================================
 
 import { TILE_SIZE } from './world.js';
@@ -7,7 +7,7 @@ import { TILE_SIZE } from './world.js';
 const MISSIONS = [
     {
         id: 'intro',
-        title: 'WELCOME TO VICE CITY',
+        title: 'WELCOME TO NEON CITY',
         description: 'Explore the city. Find a vehicle and drive around.',
         type: 'explore',
         target: null,
@@ -49,7 +49,7 @@ const MISSIONS = [
     {
         id: 'collector',
         title: 'THE COLLECTOR',
-        description: 'Drive to 3 pickup locations around Vice City.',
+        description: 'Drive to 3 pickup locations around Neon City.',
         type: 'multi_pickup',
         pickups: [
             { x: 25 * TILE_SIZE, y: 50 * TILE_SIZE, collected: false },

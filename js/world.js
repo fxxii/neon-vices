@@ -1,5 +1,5 @@
 // ============================================
-// GTA VI - World Generation
+// Neon Vices - World Generation
 // Procedural city with roads, buildings, parks
 // ============================================
 

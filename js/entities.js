@@ -1,5 +1,5 @@
 // ============================================
-// GTA VI - Entities
+// Neon Vices - Entities
 // Player, Vehicles, NPCs, Police
 // ============================================
 
